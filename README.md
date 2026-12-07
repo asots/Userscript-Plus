@@ -97,7 +97,7 @@ Use a mobile browser that can run a userscript manager — for example **Firefox
 other mobile userscript apps (such as those for iOS Safari) are untested.
 
 On Firefox for Android you can also install the extension from [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/userscript-plus-jae-jae/), which lists it as
-compatible with Firefox for Android 142 or newer; the extension has not been tested on Android yet.
+compatible with Firefox for Android 142 or newer.
 
 ## Using it
 

@@ -88,7 +88,7 @@
 界面已按手机尺寸设计和测试；其他手机端脚本应用（例如 iOS Safari 上的）尚未测试。
 
 安卓上的 Firefox 也可以直接从 [Firefox 附加组件](https://addons.mozilla.org/firefox/addon/userscript-plus-jae-jae/) 安装扩展版：商店标注兼容 Firefox for Android 142
-及以上版本，但扩展版尚未在安卓上实测。
+及以上版本。
 
 ## 使用
 
