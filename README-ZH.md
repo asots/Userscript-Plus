@@ -68,11 +68,11 @@
 | ------- | ---------------------------------------------------------------------------------------------------------------------- |
 | Chrome  | [Chrome 应用商店](https://chromewebstore.google.com/detail/userscript+/mdoknllmnonnnpkedlmpkhganepijdpm)               |
 | Edge    | [Microsoft Edge 加载项](https://microsoftedge.microsoft.com/addons/detail/userscript/aglcjkpdaanhpefahebgfnmlmhfdjkon) |
-| Firefox | Firefox 附加组件商店审核中，暂时请手动加载（见下方）                                                                   |
+| Firefox | [Firefox 附加组件](https://addons.mozilla.org/firefox/addon/userscript-plus-jae-jae/)                                  |
 
 扩展版还会在工具栏图标上显示脚本数量，并可以从工具栏打开列表。
 
-如需手动加载发布包，从 [最新发布](https://github.com/jae-jae/Userscript-Plus/releases/latest) 下载并解压后：
+也可以手动加载发布包：从 [最新发布](https://github.com/jae-jae/Userscript-Plus/releases/latest) 下载并解压后：
 
 - **Chrome / Edge**：打开 `chrome://extensions`（或 `edge://extensions`），开启**开发者模式**，
   点击**加载已解压的扩展程序**，选择解压后的文件夹。

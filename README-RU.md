@@ -77,11 +77,11 @@ Userscript+ ищет скрипты для открытого сайта в ис
 | ------- | -------------------------------------------------------------------------------------------------------------------------- |
 | Chrome  | [Интернет-магазин Chrome](https://chromewebstore.google.com/detail/userscript+/mdoknllmnonnnpkedlmpkhganepijdpm)           |
 | Edge    | [Надстройки Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/userscript/aglcjkpdaanhpefahebgfnmlmhfdjkon) |
-| Firefox | На проверке в Firefox Add-ons — пока загрузите вручную (ниже)                                                              |
+| Firefox | [Дополнения Firefox](https://addons.mozilla.org/firefox/addon/userscript-plus-jae-jae/)                                    |
 
 Расширение также показывает число скриптов на значке в панели инструментов.
 
-Чтобы загрузить пакет вручную, скачайте его из
+Пакет можно загрузить и вручную: скачайте его из
 [последнего релиза](https://github.com/jae-jae/Userscript-Plus/releases/latest), распакуйте и:
 
 - **Chrome / Edge**: откройте `chrome://extensions` (или `edge://extensions`), включите

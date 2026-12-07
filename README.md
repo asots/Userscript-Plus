@@ -77,11 +77,11 @@ straight from the latest GitHub release.
 | ------- | ----------------------------------------------------------------------------------------------------------------------- |
 | Chrome  | [Chrome Web Store](https://chromewebstore.google.com/detail/userscript+/mdoknllmnonnnpkedlmpkhganepijdpm)               |
 | Edge    | [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/userscript/aglcjkpdaanhpefahebgfnmlmhfdjkon) |
-| Firefox | In review on Firefox Add-ons — load it manually for now (below)                                                         |
+| Firefox | [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/userscript-plus-jae-jae/)                                    |
 
 The extension also shows the count on its toolbar icon and opens the list from the toolbar.
 
-To load a release package by hand, download it from the [latest release](https://github.com/jae-jae/Userscript-Plus/releases/latest), unzip it, and:
+You can also load a release package by hand: download it from the [latest release](https://github.com/jae-jae/Userscript-Plus/releases/latest), unzip it, and:
 
 - **Chrome / Edge**: open `chrome://extensions` (or `edge://extensions`), turn on **Developer mode**,
   click **Load unpacked** and pick the unzipped folder.
