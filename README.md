@@ -96,6 +96,9 @@ Use a mobile browser that can run a userscript manager — for example **Firefox
 **[Userscript+ from Greasy Fork](https://greasyfork.org/scripts/608380-userscript-show-site-all-userjs)** as above. The interface is designed and tested at phone sizes;
 other mobile userscript apps (such as those for iOS Safari) are untested.
 
+On Firefox for Android you can also install the extension from [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/userscript-plus-jae-jae/), which lists it as
+compatible with Firefox for Android 142 or newer; the extension has not been tested on Android yet.
+
 ## Using it
 
 - **The ring**: appears in the bottom-right corner when scripts exist for the site, showing the logo
